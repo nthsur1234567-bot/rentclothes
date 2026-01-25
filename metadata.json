@@ -1,0 +1,7 @@
+{
+  "name": "ClosetShare - ארון משותף",
+  "description": "פלטפורמת השכרת בגדים מארונות פרטיים המשתמשת בבינה מלאכותית לניתוח פריטים ותמחור אוטומטי.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
